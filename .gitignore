@@ -1,0 +1,31 @@
+# Dependencies, build output & Vercel
+node_modules/
+dist/
+.vercel/
+
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+service-account*.json
+token.json
+.clasprc.json
+
+# Local runtime / databases / generated uploads
+*.db
+*.sqlite
+*.sqlite3
+local-data/
+uploads/
+generated-pdfs/
+__pycache__/
+*.pyc
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
